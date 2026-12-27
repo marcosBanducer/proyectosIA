@@ -1,0 +1,4 @@
+.git-icaro/
+.ipynb_checkpoints/
+__pycache__/
+.env
